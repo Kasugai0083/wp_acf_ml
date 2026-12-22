@@ -35,9 +35,10 @@
 
                         <!-- 投稿日 -->
                         <time datetime="<?php echo esc_attr( get_the_date('c') ); ?>">
-                            <?php echo esc_html( get_the_date() ); ?>
+                            <?php echo esc_html( get_the_date(
+                                vanilla_text('Y年n月j日', 'F j, Y')
+                            ) ); ?>
                         </time>
-
                         <!-- タイトル -->
                         <h2 class="post-card-title">
                             <a href="<?php the_permalink(); ?>">
