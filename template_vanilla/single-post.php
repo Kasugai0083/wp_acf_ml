@@ -62,7 +62,7 @@ get_header();
                 $event_date_display = '';
                 if ( $event_date ) {
                     $date_object = false;
-                    foreach ( array('Ymd', 'Y-m-d', 'Y/m/d') as $date_format ) {
+                    foreach ( array('Ymd', 'Y-m-d', 'Y/m/d', 'd/m/Y') as $date_format ) {
                         $date_object = DateTime::createFromFormat('!' . $date_format, (string) $event_date);
                         if ( $date_object instanceof DateTime ) {
                             break;
@@ -73,7 +73,7 @@ get_header();
                         : (string) $event_date;
                 }
 
-                $has_event_info = $event_date_display || $event_location || $event_participants !== null;
+                $has_event_info = $event_date_display || $event_location || $event_participants !== '';
                 ?>
 
                 <?php if ( $has_event_info ) : ?>

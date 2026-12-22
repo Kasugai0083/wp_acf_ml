@@ -143,3 +143,16 @@ function vanilla_scripts() {
 
 add_action('wp_enqueue_scripts', 'vanilla_scripts');
 
+/*====================================================================
+    お知らせ一覧ページのタイトル多言語対応
+====================================================================*/
+function vanilla_news_document_title($title) {
+
+    if (is_post_type_archive('news')) {
+        $title['title'] = vanilla_text('お知らせ', 'News');
+    }
+
+    return $title;
+}
+
+add_filter('document_title_parts', 'vanilla_news_document_title');
