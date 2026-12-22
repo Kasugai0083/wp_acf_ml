@@ -6,6 +6,7 @@ Template Vanilla｜多言語・カスタムコンテンツ対応
 ---
 
 **閲覧用URL**：https://kasugai0083.shop/
+
 **管理画面**：https://kasugai0083.shop/wp-admin/index.php  
 
 ---
